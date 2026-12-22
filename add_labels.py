@@ -3,7 +3,7 @@ import os
 import pandas as pd
 import re
 
-csv_file = './Artworks/artists.csv'
+csv_file = './labels/artists.csv'
 
 artist_list = pd.read_csv(csv_file).set_index('name')
 print(artist_list)
@@ -28,4 +28,4 @@ for img in image_list:
 labels = pd.DataFrame(labels, columns=['file_path', 'file_name', 'img_name', 'img_id', 'img_index'])
 labels = labels.sort_values(by=['file_path']).reset_index(drop=True).reset_index().rename(columns={"level_0":'order'})
 print(labels)
-labels.to_csv('./Artworks/labels.csv', index=False)
+labels.to_csv('./labels/labels.csv', index=False)

@@ -54,7 +54,7 @@ st.markdown("</br>", unsafe_allow_html=True)
 
 with st.beta_expander("2. Import data"):
 
-    df = pd.read_csv('./Artworks/artists.csv')
+    df = pd.read_csv('./labels/artists.csv')
     st.dataframe(df, 1000, 400)
 
     st.markdown("---", unsafe_allow_html=True)
@@ -99,7 +99,7 @@ with st.beta_expander("5. Nationality of Painters"):
     df_nationality = pd.DataFrame(df['nationality'].str.split(',').str[0])
     df_nationality = df_nationality.replace('Flemish', 'Belgian')
 
-    df_latlong = pd.read_csv('./Artworks/world_country_and_usa_states_latitude_and_longitude_values.csv')
+    df_latlong = pd.read_csv('./labels/world_country_and_usa_states_latitude_and_longitude_values.csv')
     df_latlong = df_latlong.drop(columns=['country_code','usa_state_code', 'usa_state_latitude', 'usa_state_longitude', 'usa_state'])
 
     # source = urllib.request.urlopen('https://www.englishclub.com/vocabulary/world-countries-nationality.php').read()
@@ -107,9 +107,9 @@ with st.beta_expander("5. Nationality of Painters"):
 
     # table = soup.find( "table", {"class":"ec-table"} )
     # df_nat_adj = pd.read_html(str(table))[0]
-    # df_nat_adj.to_csv(r'./Artworks/nation_adj.csv')
+    # df_nat_adj.to_csv(r'./labels/nation_adj.csv')
     
-    df_nat_adj = pd.read_csv('./Artworks/nation_adj.csv')
+    df_nat_adj = pd.read_csv('./labels/nation_adj.csv')
     df_nat_adj = df_nat_adj.drop(columns=['Unnamed: 0','person']).rename(columns={"adjective": "nationality"})
 
     df_nat_adj = df_nat_adj.replace('United Kingdom (UK)', 'United Kingdom')
