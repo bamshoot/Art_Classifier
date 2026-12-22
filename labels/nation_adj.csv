@@ -1,0 +1,181 @@
+,country,adjective,person
+0,Afghanistan,Afghan,an Afghan
+1,Albania,Albanian,an Albanian
+2,Algeria,Algerian,an Algerian
+3,Andorra,Andorran,an Andorran
+4,Angola,Angolan,an Angolan
+5,Argentina,Argentinian,an Argentinian
+6,Armenia,Armenian,an Armenian
+7,Australia,Australian,an Australian
+8,Austria,Austrian,an Austrian
+9,Azerbaijan,Azerbaijani,an Azerbaijani
+10,Bahamas,Bahamian,a Bahamian
+11,Bahrain,Bahraini,a Bahraini
+12,Bangladesh,Bangladeshi,a Bangladeshi
+13,Barbados,Barbadian,a Barbadian
+14,Belarus,Belarusian or Belarusan,a Belarusian or a Belarusan
+15,Belgium,Belgian,a Belgian
+16,Belize,Belizean,a Belizean
+17,Benin,Beninese,a Beninese
+18,Bhutan,Bhutanese,a Bhutanese
+19,Bolivia,Bolivian,a Bolivian
+20,Bosnia-Herzegovina,Bosnian,a Bosnian
+21,Botswana,Botswanan,a Tswana
+22,Brazil,Brazilian,a Brazilian
+23,Britain,British,a Briton
+24,Brunei,Bruneian,a Bruneian
+25,Bulgaria,Bulgarian,a Bulgarian
+26,Burkina,Burkinese,a Burkinese
+27,Burma (official name Myanmar),Burmese,a Burmese
+28,Burundi,Burundian,a Burundian
+29,Cambodia,Cambodian,a Cambodian
+30,Cameroon,Cameroonian,a Cameroonian
+31,Canada,Canadian,a Canadian
+32,Cape Verde Islands,Cape Verdean,a Cape Verdean
+33,Chad,Chadian,a Chadian
+34,Chile,Chilean,a Chilean
+35,China,Chinese,a Chinese
+36,Colombia,Colombian,a Colombian
+37,Congo,Congolese,a Congolese
+38,Costa Rica,Costa Rican,a Costa Rican
+39,Croatia,Croat or Croatian,a Croat or a Croatian
+40,Cuba,Cuban,a Cuban
+41,Cyprus,Cypriot,a Cypriot
+42,Czech Republic,Czech,a Czech
+43,Denmark,Danish,a Dane
+44,Djibouti,Djiboutian,a Djiboutian
+45,Dominica,Dominican,a Dominican
+46,Dominican Republic,Dominican,a Dominican
+47,Ecuador,Ecuadorean,an Ecuadorean
+48,Egypt,Egyptian,an Egyptian
+49,El Salvador,Salvadorean,a Salvadorean
+50,England,English,"an Englishman, an Englishwoman"
+51,Eritrea,Eritrean,an Eritrean
+52,Estonia,Estonian,an Estonian
+53,Ethiopia,Ethiopian,an Ethiopian
+54,Fiji,Fijian,a Fijian
+55,Finland,Finnish,a Finn
+56,France,French,"a Frenchman, a Frenchwoman"
+57,Gabon,Gabonese,a Gabonese
+58,"Gambia, the",Gambian,a Gambian
+59,Georgia,Georgian,a Georgian
+60,Germany,German,a German
+61,Ghana,Ghanaian,a Ghanaian
+62,Greece,Greek,a Greek
+63,Grenada,Grenadian,a Grenadian
+64,Guatemala,Guatemalan,a Guatemalan
+65,Guinea,Guinean,a Guinean
+66,Guyana,Guyanese,a Guyanese
+67,Haiti,Haitian,a Haitian
+68,Holland (also Netherlands),Dutch,"a Dutchman, a Dutchwoman"
+69,Honduras,Honduran,a Honduran
+70,Hungary,Hungarian,a Hungarian
+71,Iceland,Icelandic,an Icelander
+72,India,Indian,an Indian
+73,Indonesia,Indonesian,an Indonesian
+74,Iran,Iranian,an Iranian
+75,Iraq,Iraqi,an Iraqi
+76,"Ireland, Republic of",Irish,"an Irishman, an Irishwoman"
+77,Italy,Italian,an Italian
+78,Jamaica,Jamaican,a Jamaican
+79,Japan,Japanese,a Japanese
+80,Jordan,Jordanian,a Jordanian
+81,Kazakhstan,Kazakh,a Kazakh
+82,Kenya,Kenyan,a Kenyan
+83,Kuwait,Kuwaiti,a Kuwaiti
+84,Laos,Laotian,a Laotian
+85,Latvia,Latvian,a Latvian
+86,Lebanon,Lebanese,a Lebanese
+87,Liberia,Liberian,a Liberian
+88,Libya,Libyan,a Libyan
+89,Liechtenstein,-,a Liechtensteiner
+90,Lithuania,Lithuanian,a Lithuanian
+91,Luxembourg,-,a Luxembourger
+92,Macedonia,Macedonian,a Macedonian
+93,Madagascar,Malagasy or Madagascan,a Malagasy or a Madagascan
+94,Malawi,Malawian,a Malawian
+95,Malaysia,Malaysian,a Malaysian
+96,Maldives,Maldivian,a Maldivian
+97,Mali,Malian,a Malian
+98,Malta,Maltese,a Maltese
+99,Mauritania,Mauritanian,a Mauritanian
+100,Mauritius,Mauritian,a Mauritian
+101,Mexico,Mexican,a Mexican
+102,Moldova,Moldovan,a Moldovan
+103,Monaco,Monégasque or Monacan,a Monégasque or a Monacan
+104,Mongolia,Mongolian,a Mongolian
+105,Montenegro,Montenegrin,a Montenegrin
+106,Morocco,Moroccan,a Moroccan
+107,Mozambique,Mozambican,a Mozambican
+108,Myanmar see Burma,-,-
+109,Namibia,Namibian,a Namibian
+110,Nepal,Nepalese,a Nepalese
+111,"Netherlands, the (see Holland)",Dutch,"a Dutchman, a Dutchwoman, or a Netherlander"
+112,New Zealand,"New Zealand (used attributively only, as in New Zealand butter but not He is New Zealand)",a New Zealander
+113,Nicaragua,Nicaraguan,a Nicaraguan
+114,Niger,Nigerien,a Nigerien
+115,Nigeria,Nigerian,a Nigerian
+116,North Korea,North Korean,a North Korean
+117,Norway,Norwegian,a Norwegian
+118,Oman,Omani,an Omani
+119,Pakistan,Pakistani,a Pakistani
+120,Panama,Panamanian,a Panamanian
+121,Papua New Guinea,Papua New Guinean or Guinean,a Papua New Guinean or a Guinean
+122,Paraguay,Paraguayan,a Paraguayan
+123,Peru,Peruvian,a Peruvian
+124,the Philippines,Philippine or Filipino,"a Filipino (male/female), a Filipina (female)"
+125,Poland,Polish,a Pole
+126,Portugal,Portuguese,a Portuguese
+127,Qatar,Qatari,a Qatari
+128,Romania,Romanian,a Romanian
+129,Russia,Russian,a Russian
+130,Rwanda,Rwandan,a Rwandan
+131,Saudi Arabia,Saudi Arabian or Saudi,a Saudi Arabian or a Saudi
+132,Scotland,Scottish,a Scot
+133,Senegal,Senegalese,a Senegalese
+134,Serbia,Serb or Serbian,a Serb or a Serbian
+135,"Seychelles, the",Seychellois,a Seychellois
+136,Sierra Leone,Sierra Leonian,a Sierra Leonian
+137,Singapore,Singaporean,a Singaporean
+138,Slovakia,Slovak,a Slovak
+139,Slovenia,Slovene or Slovenian,a Slovene or a Slovenian
+140,Solomon Islands,-,a Solomon Islander
+141,Somalia,Somali,a Somali
+142,South Africa,South African,a South African
+143,South Korea,South Korean,a South Korean
+144,Spain,Spanish,a Spaniard
+145,Sri Lanka,Sri Lankan,a Sri Lankan
+146,Sudan,Sudanese,a Sudanese
+147,Suriname,Surinamese,a Surinamer or a Surinamese
+148,Swaziland,Swazi,a Swazi
+149,Sweden,Swedish,a Swede
+150,Switzerland,Swiss,a Swiss
+151,Syria,Syrian,a Syrian
+152,Taiwan,Taiwanese,a Taiwanese
+153,Tajikistan,Tajik or Tadjik,a Tajik or a Tadjik
+154,Tanzania,Tanzanian,a Tanzanian
+155,Thailand,Thai,a Thai
+156,Togo,Togolese,a Togolese
+157,Trinidad and Tobago,Trinidadian Tobagan Tobagonian,a Trinidadian a Tobagan a Tobagonian
+158,Tunisia,Tunisian,a Tunisian
+159,Turkey,Turkish,a Turk
+160,Turkmenistan,Turkmen or Turkoman,a Turkmen or a Turkoman
+161,Tuvalu,Tuvaluan,a Tuvaluan
+162,Uganda,Ugandan,a Ugandan
+163,Ukraine,Ukrainian,a Ukrainian
+164,United Arab Emirates (UAE),"UAE or Emirates (used attributively only, as in UAE buildings, Emirates holidays but not He is UAE, I am Emirates) or Emirati",an Emirati
+165,United Kingdom (UK),"UK (used attributively only, as in UK time but not He is UK) or British",a Briton
+166,United States of America (USA),"US (used attributively only, as in US aggression but not He is US)",a US citizen
+167,Uruguay,Uruguayan,a Uruguayan
+168,Uzbekistan,Uzbek,an Uzbek
+169,Vanuatu,Vanuatuan,a Vanuatuan
+170,Vatican City,-,-
+171,Venezuela,Venezuelan,a Venezuelan
+172,Vietnam,Vietnamese,a Vietnamese
+173,Wales,Welsh,"a Welshman, a Welshwoman"
+174,Western Samoa,Western Samoan,a Western Samoan
+175,Yemen,Yemeni,a Yemeni
+176,Yugoslavia,Yugoslav,a Yugoslav
+177,Zaire,Zaïrean,a Zaïrean
+178,Zambia,Zambian,a Zambian
+179,Zimbabwe,Zimbabwean,a Zimbabwean
